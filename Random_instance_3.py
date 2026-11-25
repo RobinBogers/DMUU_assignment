@@ -48,5 +48,4 @@ CR_i_new=(s+k-c_i_new)/(s+k-r)
 # Tabulation of new data
 Instance_3=np.column_stack((Supplier.round(0),p_i_new.round(2),y_i_new.round(2),c_i_new.round(1),c_i_eff_new.round(1),CR_i_new.round(2),Exp_R_i_new.round(2),Var_R_i_new.round(2)))
 print(Instance_3)
-
-    
+print(mu)
