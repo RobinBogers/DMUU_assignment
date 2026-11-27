@@ -8,7 +8,8 @@ k = 15
 r = 10
 c =20.14519834
 N = 100000
-
+seed = 3003
+np.random.seed(seed)
 
 for i in range(N):
     demand = max(0,np.random.normal(353.1207454166006,76.0345963015797))
@@ -31,6 +32,7 @@ ci = stats.t.interval(
 )
 print("confidence interval:",ci)
 plt.hist(profit, bins=50, edgecolor='black')
+
 
 plt.xlabel('Value')
 plt.ylabel('Frequency')

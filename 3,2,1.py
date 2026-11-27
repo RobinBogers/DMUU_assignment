@@ -10,7 +10,7 @@ r = 10
 c =20.14519834
 N = 100000
 
-np.random.seed(0)
+np.random.seed(3003)
 for i in range(N):
     demand = max(0,np.random.normal(353.1207454166006,76.0345963015797))
     if np.random.uniform() >= 0.20393933:

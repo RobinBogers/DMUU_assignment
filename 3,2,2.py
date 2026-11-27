@@ -11,7 +11,7 @@ r = 10
 c =20.14519834
 N = 100000
 
-np.random.seed(0)
+np.random.seed(3003)
 for i in range(int(N/2)):
     Z = np.random.normal()
     demand_positive = max(0,353.1207454166006 + Z* 76.0345963015797)
